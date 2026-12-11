@@ -320,6 +320,77 @@ Ordinary ratings and the full text of −1 comments may be paged behind a cursor
 
 ---
 
+## Entry 11 — Adoption of the bylaws, P1-001 Bootstrap Board v1.0, and amendment of the official document to its text of 2026-12-10
+
+| | |
+|---|---|
+| **Date of act** | 2026-12-10 |
+| **Recorded** | 2026-12-11 |
+| **Type** | Bootstrap act — adoption of a governance instrument, and amendment of the official document (§9.2) and of its invariant registry (§9.16) |
+| **Authority** | §16.1 of version 1.0 (founder board exercising the powers of the membership), with Article XV for the bylaws and §9.2 and §9.16 for the official document. Recorded under §9.5, which has the same number in both versions. |
+| **Decided by** | The founder board, as reported by the President (Jodson Graves) |
+| **Status** | Valid; open to the membership under §2.3. In effect from 2026-12-10. |
+
+Section numbers in this entry are those of version 1.0 of the bylaws, unless the text says "Bootstrap Board". The act was taken under version 1.0, which was in force until the act.
+
+**What was decided.**
+
+1. **The bylaws.** [P1-001 Bootstrap Board v1.0](https://github.com/NTARI-RAND/bylaws/blob/main/P1-001_Bylaws_Bootstrap-Board_v1.0.md), dated 2026-12-02, is adopted. It is the version in force from 2026-12-10. It replaces [version 1.0](https://github.com/NTARI-RAND/bylaws/blob/main/P1-001_Bylaws_v1.0.md). Version 1.0 stays in the bylaws repository with its translations, and it is not edited.
+2. **The official document.** Its text of 2026-12-10 replaces the text that was on Janus main at commit [`4fc77a0`](https://github.com/NTARI-RAND/Janus/tree/4fc77a0). [This comparison](https://github.com/NTARI-RAND/Janus/compare/4fc77a0...4f7368a) shows the change.
+3. **Its license.** The License paragraph now releases JFA software "under the GNU Affero General Public License, version 3 only (AGPL-3.0-only)", and it says: "The specification is licensed under AGPL-3.0-only." Before this act, the paragraph said "generally" version 3 "or later" for the software, and the footer licensed the specification under CC BY-SA 4.0. This is the separate act that Entry 9 said a change to the official document's license needs. No act may impair a license already granted (§13.2; Bootstrap Board §15.2). So the versions of the specification up to commit `4fc77a0` stay available under CC BY-SA 4.0 as well.
+
+**What the new texts change.**
+
+- **The official document.** After the Introduction, a new part, The Standard, holds the License, a new Terms section, the twelve lines (each with a plain sentence), Functional layers, an example of two cities that runs through the fifteen tiers, and the five layers. The tiers are now Protocol, Orchestration and Frontend. The sections "Why This Matters" and "Principles" are removed. The References list is longer.
+- **The bylaws.** Bootstrap Board v1.0 has 18 articles. Version 1.0 had 16 articles and an appendix. In Bootstrap Board numbering, these are the main changes. The purpose of the Institute is "to improve the internet" (§1.4). During bootstrap, the Bootstrap Board is the board of directors: five seats, each with a seat contract attached as Attachments 1 to 5 (§18.3). The Bootstrap Board is dissolved as the federations deliver letters of relinquishment to the founders (§18.2). An amendment of the JFA specification comes only from the Governance Federation, after Governance RAND has recorded its reasons (§9.2). An amendment of the bylaws or of the JFA specification needs a majority vote in each federation. It must be driven by adopted RAND documentation or by records made under §9.5, and a six-month probationary period follows (§17.1). Where the bylaws and the JFA specification disagree, the specification controls (§17.2).
+
+**Registry change under §9.16.** The registry goes from 30 invariants to 23. No invariant is added, and no identifier is reused. Seven are retired:
+
+| Identifier | Section | Binding | Why retired |
+|---|---|---|---|
+| `P-coordinate-check` | Principles | document | The Principles section is removed. |
+| `P-cost-of-leaving` | Principles | instrument | The Principles section is removed. |
+| `P-lean-code` | Principles | implementation | The Principles section is removed. |
+| `SUB-redundant-execution` | Substrate | implementation | The Substrate tiers no longer state the two-host rule. |
+| `REC-six-holders` | Record | implementation | The Record tiers no longer state the six holders. |
+| `REC-truth-not-currency` | Record | implementation | Line 4 now carries what it stated. Lineage: `L4` carries `REC-truth-not-currency` from 2026-12-10. |
+| `GOV-prosumer-membership` | Governance | instrument | The Governance layer no longer states the membership terms. |
+
+Fourteen are altered:
+
+- Eight move into the new Terms section. Their anchors are now in the definitions of Witness and Public chain: `REC-public-chain`, `REC-witness-work`, `REC-witness-minimum`, `REC-witness-draw`, `COV-adjudicators`, `COV-operators-adjudicate`, `COV-operator-dispute-witnesses` and `COV-witness-adjudication`. The binding of `COV-operator-dispute-witnesses` also changes from instrument to implementation, because the Witness definition now states the routing.
+- Six keep their sections and get new anchors: `INTRO-janus`, `INTRO-endogenous`, `L7`, `L8`, `L9` and `L10`.
+
+Nine are unchanged: `SUB-no-inbound-requirement`, `L1` to `L6`, `L11` and `L12`. The suite's `--list` option gives each anchor and its history.
+
+**The §9.2 precondition is satisfied.** The conformance suite passes against the amended text. Every document check passes, and the 23 registered anchors are present in their sections. The count published with this run under §9.15 is 2 bound, 21 unbound. Check D6, which keeps retired concepts retired, passes. The concept triage record is not amended. Anyone can reproduce the run under §9.17:
+
+```bash
+python jfa-conformance-suite.py   # from a checkout of NTARI-RAND/Janus
+```
+
+**Where the act is in the repositories.**
+
+- [NTARI-RAND/bylaws#13](https://github.com/NTARI-RAND/bylaws/pull/13), merged 2026-12-10 at 16:56 UTC (`b411c4f`, `cac3edd`): Bootstrap Board v1.0 published as a draft, and the bylaws suite made to check every version.
+- [NTARI-RAND/Janus#31](https://github.com/NTARI-RAND/Janus/pull/31), merged at 22:13 UTC: the amended official document and its suite (`4f7368a`), the move of the repository to AGPL-3.0-only (`f8adcab`), and the approved text named at the top of the READMEs (`b217c26`).
+- [NTARI-RAND/bylaws#14](https://github.com/NTARI-RAND/bylaws/pull/14), merged at 22:19 UTC (`8f9a249`): Bootstrap Board v1.0 shown as the version in force.
+
+**Companion records updated with the act.** In Janus, the separate license file for the specification (`LICENSE-SPEC`) is removed. The README and P1-004, each with its 7 translations, and the structure article now state AGPL-3.0-only. The README, CONTRIBUTING and the structure article give the new invariant counts. In the bylaws repository, the README and its 7 translations show Bootstrap Board v1.0 as the version in force. The bylaws suite registers it as a draft until its translations are added.
+
+**Not entered before this act.** Three earlier amendments of the official document reached Janus main after Entry 2, and they have no entry: [#6](https://github.com/NTARI-RAND/Janus/pull/6) (transport priced as a third sovereign spend, 2026-09-13), [#18](https://github.com/NTARI-RAND/Janus/pull/18) (Act 1 of the amendment plan, 2026-10-08, which took the registry from 26 to 30 invariants) and [#23](https://github.com/NTARI-RAND/Janus/pull/23) (a date corrected in the References, 2026-10-19). This entry records only the change from the text at `4fc77a0`. The three are flagged for the office of the Secretary to enter retrospectively.
+
+**What this act did not decide.**
+
+- **The seat contracts.** Bootstrap Board §18.3 attaches a seat contract for each of the five seats (Attachments 1 to 5). They are not in the bylaws repository. This entry does not record their approval or their signature.
+- **Translations.** Bootstrap Board v1.0 is in English only, and its translations are in preparation. The 7 translations of the official document follow its English text of 2026-09-08. This act changes neither.
+- **The registry under the new bylaws.** Bootstrap Board §9.5 adds transmissions in the Stack and the notices of Article XIII to what this registry records. Bootstrap Board §18.4 reserves §§18.5–18.10 of the bylaws for the bootstrap act record. This act does not decide how the registry meets these provisions. The header of this file and the README of this repository cite version 1.0, and this act does not change them.
+- **"Or any later version".** Entry 9 left open whether the Institute later widens its works to "or any later version". It stays open.
+- **Citations in code repositories.** Two repositories still name retired identifiers. The conformance tests of [sohocloud-protocol](https://github.com/NTARI-RAND/sohocloud-protocol) cite `P-lean-code`, and the CONFORMANCE.md file of [Cloudy](https://github.com/NTARI-RAND/Cloudy) names `REC-six-holders`. The suite's `--bindings` scan fails when a test cites an unregistered identifier, so those citations need to change in their own repositories.
+
+**Source of this entry.** The President's statement of 2026-12-10 in a working session: "Board approval is secured." This entry is made from that statement, not from a minute, a ballot or a written consent. A reader should weight it accordingly. If such a record exists, a later annotating entry can cite it.
+
+---
+
 ## Deliberately not entered
 
 Recorded so the gaps are visible rather than silent, per the discipline of §2.5.
