@@ -391,6 +391,53 @@ python jfa-conformance-suite.py   # from a checkout of NTARI-RAND/Janus
 
 ---
 
+## Entry 12 — Who merges in the NTARI-RAND repositories, and a standing log of bootstrap acts
+
+| | |
+|---|---|
+| **Date of act** | 2026-12-15 |
+| **Recorded** | 2026-12-15 |
+| **Type** | Bootstrap act — a standing rule for merging pull requests in the Institute's code organization on GitHub (NTARI-RAND), and for recording those merges |
+| **Authority** | Bootstrap Board v1.0 §18.1 and §18.3; recorded under §9.5 |
+| **Decided by** | The Bootstrap Board, as reported by the President (Jodson Graves) |
+| **Status** | Valid; open to the membership under §2.3. In effect from 2026-12-15. Points 4 and 5 need the setup listed below. |
+
+Section numbers in this entry are those of [P1-001 Bootstrap Board v1.0](https://github.com/NTARI-RAND/bylaws/blob/main/P1-001_Bylaws_Bootstrap-Board_v1.0.md). "The architect" is the person who decides what a change is for and whether it lands. The President holds that role.
+
+**What was decided.**
+
+1. **Who merges.** The architect merges every pull request. What changed decides whether anyone else must approve it first.
+
+   | What changed | Approval needed before the merge | How it is recorded |
+   |---|---|---|
+   | Documents, translations and repository settings | None beyond the architect's, even when the pull request comes from the architect's own account | Logged as a bootstrap act |
+   | Code | A developer other than the author | The approval on the pull request |
+
+2. **What counts as code.** Files that decide what software must do, such as `SPEC.md`, `CONFORMANCE.md` and automated check workflows, count as code.
+3. **What is not covered.** Amendments of the JFA specification and of the bylaws. The Bootstrap Board decides those, and each gets its own entry in this registry.
+4. **How merges and settings are logged.** A pull request for a document or a translation carries the label `bootstrap-act`. A repository setting changed outside a pull request gets one line on a running log issue in this repository, written by whoever changed it.
+5. **How the log reaches this registry.** Once a month, one entry lists everything logged since the last one.
+
+**Why.** GitHub requires one approval on every pull request in NTARI-RAND, from someone other than its author. On 2026-12-15 the organization had 121 open pull requests, and 69 of them came from the Institute's own account, whose holder cannot approve them. Documents and translations waited in the same queue as code. This rule lets them move on the architect's decision and keeps that decision visible. It keeps a second person's approval on code, where an unnoticed fault does the most harm.
+
+**What this means on GitHub.** The organization's rule that requires one approval is not changed. An organization administrator can merge without that approval, and a document or translation merged under point 1 may use that power. The label shows that it was used under this entry.
+
+**A limit, stated plainly.** Acts logged under point 5 can reach this registry up to a month after they are taken. Until then, the labeled pull requests and the log issue are their public record. Each monthly entry gives the date of every act it lists.
+
+**Still to be set up.**
+
+- The `bootstrap-act` label in each repository, and the log issue in this one.
+- The `CLAUDE.md` files of [Agrinet](https://github.com/NTARI-RAND/Agrinet), [Cloudy](https://github.com/NTARI-RAND/Cloudy) and [sohocloud-protocol](https://github.com/NTARI-RAND/sohocloud-protocol). Each says that the author never merges their own pull request. Each needs the exception for documents, translations and settings.
+
+**What this act did not decide.**
+
+- Which developers review code, or who reviews code from outside contributors.
+- Anything about merges made before 2026-12-15. They are not relabeled or entered by this act.
+
+**Source of this entry.** The President's statement of 2026-12-15 in a working session: "Board accepted." The rule's text is the section "Who merges" of the Institute's repository operating manual, which the President accepted the same day. The manual is a working document that is not published in a repository, so the rule is given in full here. This entry is made from that statement, not from a minute, a ballot or a written consent. A reader should weight it accordingly. If such a record exists, a later annotating entry can cite it.
+
+---
+
 ## Deliberately not entered
 
 Recorded so the gaps are visible rather than silent, per the discipline of §2.5.
